@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Customer_Name,Category,Region,Sales,Quantity
+ORD001,2026-05-01,Amit Sharma,Electronics,North,25000.0,2
+ORD002,2026-01-10,Priya Patil,Furniture,West,18000.0,1
+ORD003,2026-01-15,Rahul Verma,Electronics,South,32000.0,3
+ORD004,2026-01-20,Neha Singh,Clothing,East,8500.0,5
+ORD005,2026-01-25,Unknown,Furniture,West,15000.0,2
+ORD006,2026-02-01,Karan Mehta,Electronics,North,20250.0,1
+ORD007,2026-05-02,Sneha Joshi,Clothing,South,12000.0,4
+ORD008,2026-02-10,Vikram Rao,Furniture,East,22000.0,2
+ORD009,2026-02-15,Anjali Desai,Electronics,North,28000.0,2
+ORD010,2026-02-20,Rohan Shah,Clothing,West,9500.0,3
+ORD011,2026-02-25,Meera Iyer,Furniture,South,19500.0,2
+ORD012,2026-03-01,Arjun Nair,Electronics,East,35000.0,3
+ORD013,2026-05-03,Pooja Kulkarni,Clothing,North,11000.0,4
+ORD014,2026-03-10,Sanjay Gupta,Furniture,West,21000.0,2
+ORD015,2026-03-15,Unknown,Electronics,South,30000.0,2
